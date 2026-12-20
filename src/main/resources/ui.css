@@ -1,0 +1,21 @@
+.root { -fx-font-family:"Trebuchet MS"; -fx-background-color:#191917; -fx-font-size:15px; }
+.label {-fx-text-fill:#fff8e6;}
+.title {-fx-font-family:"Impact";-fx-font-size:34px;}
+.logo {-fx-font-size:21px;-fx-font-weight:bold;-fx-text-fill:#ffcf38;}
+.muted {-fx-text-fill:#c6c3b9;-fx-font-size:14px;}
+.card {-fx-padding:16;}
+.button {-fx-background-color:#383833;-fx-text-fill:#fff8e6;-fx-font-weight:bold;-fx-padding:11 18;-fx-background-radius:2;-fx-cursor:hand;}
+.button:hover {-fx-background-color:#56564e;}
+.primary {-fx-background-color:#ffcf38;-fx-text-fill:#191917;}
+.primary:hover {-fx-background-color:#ffe080;}
+.button:pressed {-fx-translate-y:2;}
+.text-field {-fx-background-color:#2c2c28;-fx-text-fill:#fff8e6;-fx-prompt-text-fill:#bcb8ad;-fx-padding:12;-fx-border-width:0 0 2 0;-fx-border-color:#68685f;}
+.text-field:focused {-fx-border-color:#ffcf38;}
+
+.bot-level { -fx-background-color:#403d30; -fx-background-radius:0; -fx-cursor:hand; -fx-padding:3 7; }
+.bot-level:hover, .bot-level:showing { -fx-background-color:#595137; }
+.bot-level > .label { -fx-text-fill:#ffcf38; -fx-font-weight:bold; -fx-font-size:14px; }
+.bot-level .arrow { -fx-background-color:#ffcf38; }
+.bot-level .context-menu { -fx-background-color:#242422; -fx-padding:3; }
+.bot-level .menu-item { -fx-padding:8 20; }
+.bot-level .menu-item:focused { -fx-background-color:#49412b; }

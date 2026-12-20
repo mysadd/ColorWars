@@ -1,0 +1,15 @@
+target/
+data/
+logs/
+*.log
+.idea/
+*.iml
+.vs/
+.vscode/
+Проверка/
+*.docx
+*.mv.db
+*.trace.db
+*.zip
+.env
+.env.*
